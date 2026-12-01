@@ -1,6 +1,6 @@
 [submodule "vendor/SDL"]
 	path = vendor/SDL
-	url = https://github.com/MokaHiko/SDL.git
+	url = https://github.com/libsdl-org/SDL.git
 [submodule "vendor/VkBootstrap"]
 	path = vendor/VkBootstrap
 	url = https://github.com/charles-lunarg/vk-bootstrap.git
